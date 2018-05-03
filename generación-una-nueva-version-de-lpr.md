@@ -2,11 +2,11 @@
 # pasos para generar una nueva version de lpr:
 
 1. Crear maquina virtual para modificar llamada **origenlpr**
-* Tipo Ubuntu (64-bits)
-* 2Gb de memoria RAM
-* que bootee de livecd
-* 2 discos de 4G c/u
-* DVD con la imagen de lpr[version_inicial]
+   * Tipo Ubuntu (64-bits)
+   * 2Gb de memoria RAM
+   * que bootee de livecd
+   * 2 discos de 4G c/u 
+   * DVD con la imagen de lpr[version_inicial]
 
 2. Arrancar la maquina virtual: en el arranque seleccionar "boot system installer"
  * new user name : cualquiera , clave cualquiera, clave de root "lprlpr", nombre de la maquina "origenlpr"
