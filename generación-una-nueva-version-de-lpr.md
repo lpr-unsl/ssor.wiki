@@ -9,9 +9,9 @@
    * DVD con la imagen de lpr[version_inicial]
 
 2. Arrancar la maquina virtual: en el arranque seleccionar "boot system installer"
- * new user name : cualquiera , clave cualquiera, clave de root "lprlpr", nombre de la maquina "origenlpr"
- * crear particion  /dev/sda1 de 200 Mb con filesystem /boot
- * crear particion  /dev/sda2 con el resto del disco con filesystem /
+  * new user name : cualquiera , clave cualquiera, clave de root "lprlpr", nombre de la maquina "origenlpr"
+  * crear particion  /dev/sda1 de 200 Mb con filesystem /boot
+  * crear particion  /dev/sda2 con el resto del disco con filesystem /
 
 3. Reiniciar, sacar el dvd, y una vez andando, copiar el /root/Documents desde este git ( git clone 
 
