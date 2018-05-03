@@ -53,4 +53,13 @@
     * desmontar disco de docker
     * borrar historial de lpr antes de generar systemback
     * montar disco de systemback
-    * generar !
+
+12. generar !
+    * correr Systemback
+    * seleccionar live system create
+    * name lpr-1.6 ... por ejemplo
+    * SELECCIONAR "include the user data files"
+    * Create new 
+    * picar con el mouse en "Created Live Images" y ahi se habilita "convert to ISO" 
+    * convert to ISO 
+
