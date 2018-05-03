@@ -54,7 +54,7 @@
     * borrar historial de lpr antes de generar systemback
     * montar disco de systemback
 
-12. generar !
+12. generar ISO
     * correr Systemback
     * seleccionar live system create
     * name lpr-1.6 ... por ejemplo
