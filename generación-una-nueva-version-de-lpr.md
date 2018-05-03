@@ -25,27 +25,27 @@
    * en el contenedor instalar/modificar/borrar lo que se necesite
 
 6. Antes de generar las nuevas imagenes, borrar historial
-   * cd ; vim .bash_history
-   * unset HISTFILE && exit
-   * ya, nuevamente en lpr, ejecutar "docker commit -a "Carlost" ser servidor:1.6"
+    * cd ; vim .bash_history
+    * unset HISTFILE && exit
+    * ya, nuevamente en lpr, ejecutar "docker commit -a "Carlost" ser servidor:1.6"
 
 7. exportar la nueva imagen en lpr:
-  * docker save -o /root/Documents/images/servidor-1.6.tar servidor:1.6
-  * cd /root/Documents/images/ 
-  * gzip servidor-1.6.tar 
+   * docker save -o /root/Documents/images/servidor-1.6.tar servidor:1.6
+   * cd /root/Documents/images/ 
+   * gzip servidor-1.6.tar 
 
 8. borrar las dos imagenes y el container:
-  * docker rm ser 
-  * docker rmi servidor:1.5
-  * docker rmi servidor:1.6
+   * docker rm ser 
+   * docker rmi servidor:1.5
+   * docker rmi servidor:1.6
 
 9. generar la imagen desde el tar 
-  * docker load < /root/Documents/images/servidor-1.6.tar.gz
+   * docker load < /root/Documents/images/servidor-1.6.tar.gz
 
 10. Ultimos ajustes 
-   * modificar el script /root/Documents/inicializar.sh (:1,$ s/1.5/1.6/g)
-   * modificar todos los ./iniciar.sh de tooooodos los practicos (:1,$ s/1.5/1.6/g)
-   * revisar que funcione todo
+    * modificar el script /root/Documents/inicializar.sh (:1,$ s/1.5/1.6/g)
+    * modificar todos los ./iniciar.sh de tooooodos los practicos (:1,$ s/1.5/1.6/g)
+    * revisar que funcione todo
 
 11. Generar la nueva imagen
     * parar docker
