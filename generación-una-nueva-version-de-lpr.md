@@ -1,24 +1,30 @@
 
 # pasos para generar una nueva version de lpr:
 
+0. Verificar si existe en Virtualbox la maquina oprigenlp, if (True) arrancara y goto 4 
+
 1. Crear maquina virtual para modificar llamada **origenlpr**
    * Tipo Ubuntu (64-bits)
    * 2Gb de memoria RAM
    * que bootee de livecd
-   * 2 discos de 4G c/u 
-   * DVD con la imagen de lpr[version_inicial]
+   * 2 discos de 6G c/u 
+		lpr.vdi
+		lpr-var-lib-docker.vdi
+   * 1 disco de 6G para almacenar la generacion de la nueva imagen
+		lpr-systemback.vdi
+   * DVD con la imagen anterior de lpr[version_inicial]
 
 2. Arrancar la maquina virtual: en el arranque seleccionar "boot system installer"
    * new user name : cualquiera , clave cualquiera, clave de root "lprlpr", nombre de la maquina "origenlpr"
    * crear particion  /dev/sda1 de 200 Mb con filesystem /boot
    * crear particion  /dev/sda2 con el resto del disco con filesystem /
 
-3. Reiniciar, sacar el dvd, y una vez andando
+3. Reiniciar, sacando el dvd y generar las imagenes de docker en el segundo disco /dev/sdb ejecutando:
+   * /root/Documents/inicializar.sh
+
+4. Actualizar los scritps de practicos
    * cd /root/Documents
    * git clone https://github.com/carlostaffe/lpr.git
-
-4. generar las imagenes de docker en el segundo disco /dev/sdb ejecutando:
-   * /root/Documents/inicializar.sh
 
 5. modificar imagenes existentes en funcion del cambio que se necesite (ejemplo para el nuevo servidor:1.6):
    * en lpr ejecutar "docker run --hostname ser -it --name ser --cap-add NET_ADMIN servidor:1.5 bash"
@@ -42,7 +48,7 @@
 9. generar la imagen desde el tar 
    * docker load < /root/Documents/images/servidor-1.6.tar.gz
 
-10. Ultimos ajustes 
+10. Ultimos ajustes (ejemplo de cambio de version 1.5 a 1.6)
     * modificar el script /root/Documents/inicializar.sh (:1,$ s/1.5/1.6/g)
     * modificar todos los ./iniciar.sh de tooooodos los practicos (:1,$ s/1.5/1.6/g)
     * revisar que funcione todo
@@ -55,6 +61,7 @@
     * montar disco de systemback
 
 12. generar ISO
+    * Verificar el tema de splash.png ....
     * correr Systemback
     * seleccionar live system create
     * name lpr-1.6 ... por ejemplo
