@@ -1,17 +1,17 @@
 
 # pasos para generar una nueva version de lpr:
 
-0. Verificar si existe en Virtualbox la maquina oprigenlp, if (True) arrancara y goto 4 
+0. Verificar si existe en Virtualbox la maquina oprigenlp, if (True) arrancarla y goto 4 
 
 1. Crear maquina virtual para modificar llamada **origenlpr**
    * Tipo Ubuntu (64-bits)
    * 2Gb de memoria RAM
    * que bootee de livecd
    * 2 discos de 6G c/u 
-		lpr.vdi
-		lpr-var-lib-docker.vdi
+		* lpr.vdi
+		* lpr-var-lib-docker.vdi
    * 1 disco de 6G para almacenar la generacion de la nueva imagen
-		lpr-systemback.vdi
+		* lpr-systemback.vdi
    * DVD con la imagen anterior de lpr[version_inicial]
 
 2. Arrancar la maquina virtual: en el arranque seleccionar "boot system installer"
