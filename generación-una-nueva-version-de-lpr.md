@@ -23,8 +23,11 @@
    * /root/Documents/inicializar.sh
 
 4. Actualizar los scritps de practicos
-   * cd /root/Documents
+   * cd
+   * rm -rf Documents
    * git clone https://github.com/carlostaffe/lpr.git
+   * mv lpr Documents
+   * mkdir Documents/images
 
 5. modificar imagenes existentes en funcion del cambio que se necesite (ejemplo para el nuevo servidor:1.6):
    * en lpr ejecutar "docker run --hostname ser -it --name ser --cap-add NET_ADMIN servidor:1.5 bash"
