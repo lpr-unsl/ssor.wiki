@@ -1,8 +1,10 @@
 # version actual 2.0
 Basado en imagen de ubuntu 18.04
 
-LPR
+## LPR
+
 ubuntu 18.04 server sin nada
+
     revisar iptables FORWARD ACCEPT antes que nada
     instalacion docker-ce
     X
@@ -21,9 +23,9 @@ ubuntu 18.04 server sin nada
     apt install smbclient
     apt install cifs-utils
     modificar iptables si no se arreglo antes ....
-   systemback
+    systemback
 
-imagen router
+## imagen router
 
     apt update
     apt upgrade
@@ -41,7 +43,7 @@ imagen router
     history -c
 tamaño total: 146MB
 
-imagen cliente-cli
+## imagen cliente-cli
 
     apt update
     apt upgrade
@@ -72,7 +74,7 @@ imagen cliente-cli
     history -c
 tamaño total: 328MB
 
-imagen cliente
+## imagen cliente
 
     apt update
     apt upgrade
@@ -107,7 +109,7 @@ imagen cliente
 
 tamaño total: 528MB
 
-imagen servidor
+## imagen servidor
     apt update
     apt upgrade
     apt install iproute2
