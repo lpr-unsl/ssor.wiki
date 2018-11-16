@@ -1,6 +1,28 @@
 # version actual 2.0
 Basado en imagen de ubuntu 18.04
 
+LPR
+ubuntu 18.04 server sin nada
+    revisar iptables FORWARD ACCEPT antes que nada
+    instalacion docker-ce
+    X
+    xhost +
+    apt install wireshark
+    smb server
+    apt install vsftpd
+    apt install telnetd
+    agregar entrada en /etc/inetd.conf
+    telnet          stream  nowait  tcp     root    /usr/sbin/in.telnetd
+    apt install nfs-kernel-server
+    apt install nfs-common
+    apt install openssh-server
+    apt install git
+    apt install samba (para el practico de squid)
+    apt install smbclient
+    apt install cifs-utils
+    modificar iptables si no se arreglo antes ....
+   systemback
+
 imagen router
 
     apt update
