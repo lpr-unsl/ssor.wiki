@@ -2,6 +2,7 @@
 Basado en imagen de ubuntu 18.04
 
 imagen router
+
     apt update
     apt upgrade
     apt install iproute2
