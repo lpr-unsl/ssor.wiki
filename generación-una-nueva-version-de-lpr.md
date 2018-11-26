@@ -15,7 +15,7 @@
    * DVD con la imagen anterior de lpr[version_inicial]
 
 2. Arrancar la maquina virtual: en el arranque seleccionar "boot system installer"
-   * new user name : cualquiera , clave cualquiera, clave de root "lprlpr", nombre de la maquina "origenlpr"
+   * new user name : cualquiera , clave cualquiera, clave de root "lpr", nombre de la maquina "origenlpr"
    * crear particion  /dev/sda1 de 200 Mb con filesystem /boot
    * crear particion  /dev/sda2 con el resto del disco con filesystem /
 
