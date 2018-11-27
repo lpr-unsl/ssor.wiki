@@ -1,7 +1,9 @@
 # version actual 2.0
 
 ##LPR
+
 ubuntu 18.04 server sin nada
+
     apt update
     apt upgrade
     add-apt-repository universe
