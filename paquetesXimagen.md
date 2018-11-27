@@ -21,6 +21,10 @@ ubuntu 18.04 server sin nada
     apr install docker-ce
     #revisar iptables FORWARD ACCEPT despues de instalar docker
     apt install e17 o i3(alt+enter -> xterm)
+    # Solo para i3
+    .config/i3/config
+        workspace_layout tabbed
+        exec /usr/bin/gnome-terminal
     apt install xinit
     apt install slim
     apt install xterm 
