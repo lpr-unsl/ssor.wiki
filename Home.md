@@ -8,5 +8,5 @@ encontrarás algo de info de develop
 
 **NEW!!!**
 
-[ Paquetes & configuración ](https://github.com/carlostaffe/lpr/wiki/paquetesXimagen)
+[ Version 3.0 ...prototipo ](https://github.com/carlostaffe/lpr/wiki/Pruebas-para-automatizar-la-version-3.0-usando-como-base-alpine)
 
