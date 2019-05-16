@@ -6,7 +6,7 @@ encontrarás algo de info de develop
 
 [Actualización containers](https://github.com/carlostaffe/lpr/wiki/generaci%C3%B3n-una-nueva-version-de-lpr)
 
-**NEW!!!**
+**NEWS!!!**
 
 [ Version 3.0 ...prototipo ](https://github.com/carlostaffe/lpr/wiki/Pruebas-para-automatizar-la-version-3.0-usando-como-base-alpine)
 
