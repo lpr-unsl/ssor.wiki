@@ -3,6 +3,8 @@ contenido Dockerfile de router
     FROM alpine
     LABEL mantainer=”ctaffer@unsl.edu.ar”
     ENV TERM xterm
+    ENV PS1='\h:\w\$ '
+    WORKDIR /root
     RUN apk update
     RUN apk add bash
     RUN apk add iproute2
@@ -10,7 +12,6 @@ contenido Dockerfile de router
     RUN apk add openssh-client
     RUN apk add nano
     RUN apk add busybox-extras
-    RUN echo  PS1='\h:\w\$ ' >> /etc/profile
     USER 0:0
     CMD /bin/bash
 
