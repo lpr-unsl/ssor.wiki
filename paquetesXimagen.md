@@ -211,7 +211,7 @@ tamaño total: 528MB
     #proxy
     apt install squid
     sacar la palabra dns en el archivo /etc/nsswitch.conf -> 1.3
-    #squid se corre en lpr
+    #samba se corre en lpr
     apt autoremove
     history -c
 
