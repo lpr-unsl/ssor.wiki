@@ -200,7 +200,7 @@ tamaño total: 528MB
         FEATURE(accept_unresolvable_domains)dnl
     sacar ultima linea en /etc/mail/local-host-names -> 1.3
     apt install dovecot-pop3d
-    en el archivo /usr/share/dovecot/conf.d/10-auth.conf
+    en el archivo /etc/dovecot/conf.d/10-auth.conf
         disable_plaintext_auth = no
     #vpn
     apt install openvpn   
