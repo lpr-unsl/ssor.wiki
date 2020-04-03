@@ -51,7 +51,7 @@ ubuntu 18.04 server sin nada
     git clone https://github.com/jpetazzo/pipework.git
     copiar el binario a /usr/local/bin
     modificar iptables si no se arreglo antes .... en scripts iniciar.sh
-    git clone https://github.com/carlostaffe/lpr.git /root
+    git clone https://github.com/lpr-unsl/lpr.git /root
     mover a Documents lo que corresponda
     copiar las imagenes de contenedores
     descargar systemback

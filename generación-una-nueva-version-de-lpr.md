@@ -25,7 +25,7 @@
 4. Actualizar los scritps de practicos
    * cd
    * rm -rf Documents
-   * git clone https://github.com/carlostaffe/lpr.git 
+   * git clone https://github.com/lpr-unsl/lpr.git 
    * mv lpr Documents
    * mkdir Documents/images
 
