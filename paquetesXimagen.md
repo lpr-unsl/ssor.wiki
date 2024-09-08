@@ -1,41 +1,33 @@
-# version actual 2.0
+# version nueva de netOSLab 1.0
 
-##LPR
+##netOSLab
 
-ubuntu 18.04 server sin nada
+debian 12 bookworm server sin nada
 
     apt update
-    apt upgrade
-    add-apt-repository universe
+    #instalacion docker
+    apt install aapt-get install ca-certificates curl
+    install -m 0755 -d /etc/apt/keyrings
+    curl -fsSL https://download.docker.com/linux/debian/gpg -o /etc/apt/keyrings/docker.asc
+    chmod a+r /etc/apt/keyrings/docker.asc
+    echo \
+    "deb [arch=$(dpkg --print-architecture) signed-by=/etc/apt/keyrings/docker.asc] https://download.docker.com/linux/debian \
+    $(. /etc/os-release && echo "$VERSION_CODENAME") stable" | \
+    tee /etc/apt/sources.list.d/docker.list > /dev/null
     apt update
-    apt upgrade
-    .profile
-        PATH=#PATH:/usr/local/sbin:/usr/sbin:/sbin
-    instalacion docker-ce
-    apt install apt-transport-https ca-certificates curl software-properties-common
-    /etc/apt/sources.list.d/docker.list
-        deb [arch=amd64] https://download.docker.com/linux/ubuntu bionic stable
-    curl -fsSL https://download.docker.com/linux/ubuntu/gpg | sudo apt-key add -
-    apt update
-    apt upgrade
-    apr install docker-ce
-    #revisar iptables FORWARD ACCEPT despues de instalar docker
-    apt install e17 o i3(alt+enter -> xterm)
-    # Solo para i3
-    .config/i3/config
-        workspace_layout tabbed
-        exec /usr/bin/gnome-terminal
-    apt install xinit
-    apt install slim
-    apt install xterm 
+    apt install docker-ce docker-ce-cli containerd.io docker-buildx-plugin
+    # install Xserver
+    apt install xfce4
+    # some utilities
+    apt install terminator
     apt install x11-xserver-utils
     xhost + (para permitir a los contenedores usar la X del host)
     apt install bridge-utils
     apt install iputils-arping
     apt install arping
     apt install wireshark (para sniffear en todos lados)
-    apt install samba (para el practico de squid)
     # Para sistemas operativos de red (telnet, ftp, ssh, nfs)
+    apt install samba (para el practico de squid)
     apt install smbclient
     apt install cifs-utils
     apt install vsftpd 
@@ -45,16 +37,14 @@ ubuntu 18.04 server sin nada
     apt install nfs-kernel-server
     apt install nfs-common
     apt install openssh-server
+    # Para servicios en sistemas operativos de red
     apt install git (para clonar lpr)
-    apt install dillo 
-    descargar pipework
-    git clone https://github.com/jpetazzo/pipework.git
-    copiar el binario a /usr/local/bin
-    modificar iptables si no se arreglo antes .... en scripts iniciar.sh
     git clone https://github.com/lpr-unsl/lpr.git /root
     mover a Documents lo que corresponda
     copiar las imagenes de contenedores
-    descargar systemback
+    apt install dillo
+    #instalar systemback
+
     ./install.sh
        seleccionar opcion 4 (ubuntu 16.04)
     #generar dvd booteable
