@@ -37,6 +37,7 @@ debian 12 bookworm server sin nada
     apt install nfs-kernel-server
     apt install nfs-common
     apt install openssh-server
+        PermitRootLogin yes
     # Para servicios en sistemas operativos de red
     apt install git (para clonar lpr)
     git clone https://github.com/lpr-unsl/lpr.git /root
