@@ -57,12 +57,12 @@ debian 12 bookworm server sin nada
     history -c
     systemback
     seleccionar live system create
-    name lpr-2.0... por ejemplo
+    name netOSLab-1.0 por ejemplo
     SELECCIONAR "include the user data files"
     Create new
     picar con el mouse en "Created Live Images" y ahi se habilita "convert to ISO"
     convert to ISO
-    copiar a maquina real con scp lpr-xx.iso 10.0.2.2:/home/carlost/lpr
+    copiar a maquina real con scp netOSLab-xx.iso 10.0.2.2:/home/carlost/lpr
 
 
 Basado en imagen de ubuntu 18.04
