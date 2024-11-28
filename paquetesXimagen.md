@@ -152,25 +152,9 @@ tamaño total: 328MB
 
 tamaño total: 528MB
 
-##imagen servidor
+##imagen servidor ver repo https://github.com/lpr-unsl/imagenes-docker
 
-    apt update
-    apt upgrade
-    apt install iproute2
-    apt install net-tools (ifconfig)
-    apt install telnet
-    apt install netcat
-    apt install iptables
-    apt install rsyslog (para ver los errores de los servicios en el log)
-    apt install ethtool
-    apt install tcpdump
-    apt install iputils-ping
-    apt install vim
-    .vimrc set bg=dark -> 1.3
-    apt install nano
-    apt install less
-    apt install openssh-client
-    apt install openssh-server
+
     # dhcp
     apt install isc-dhcp-server
     apt install isc-dhcp-relay
